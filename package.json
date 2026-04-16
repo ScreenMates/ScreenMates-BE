@@ -1,60 +1,28 @@
 {
-  "name": "@screenmates/desktop-app-be",
-  "version": "1.4.0",
-  "main": "main.js",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/ScreenMates/ScreenMates-Desktop-App-BE.git"
-  },
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend for Watch&Match Tinder-like matching system",
+  "main": "src/index.js",
   "scripts": {
-    "start": "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "electron": "electron .",
-    "dist": "electron-builder --win",
-    "dist:win": "electron-builder --win",
-    "dist:linux": "electron-builder --linux",
-    "dist:all": "electron-builder --win --linux"
-  },
-  "build": {
-    "appId": "com.screenmates.app",
-    "productName": "ScreenMates",
-    "files": [
-      "main.js",
-      "preload.js",
-      "package.json",
-      "README.md",
-      "LetsWatch_Proje_Raporu.pdf"
-    ],
-    "directories": {
-      "output": "dist"
-    },
-    "publish": [
-      "github"
-    ],
-    "win": {
-      "target": "nsis"
-    },
-    "linux": {
-      "target": [
-        "AppImage",
-        "deb"
-      ],
-      "category": "Video"
-    }
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
   },
   "keywords": [],
-  "author": "Talha Kağan Tosun <talhakaagantosun@gmail.com>",
+  "author": "",
   "license": "ISC",
-  "description": "Desktop Application Backend (Electron Main Process) for ScreenMates",
-  "devDependencies": {
-    "concurrently": "^9.2.1",
-    "cross-env": "^10.1.0",
-    "electron": "^39.2.7",
-    "electron-builder": "^26.4.0",
-    "wait-on": "^9.0.3"
-  },
   "dependencies": {
-    "dotenv": "^17.2.3",
-    "nodemailer": "^7.0.12"
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.1",
+    "socket.io": "^4.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
   }
 }
